@@ -1,0 +1,7 @@
+# ninja log v5
+2	248	7560039737586285	build.ninja	2fcfa4095e0fbf6f
+18	82	7560039739124682	CMakeFiles/Codigo_Fonte.dir/funcao.c.obj	de969f74fce207c
+21	96	7560039739277599	CMakeFiles/Codigo_Fonte.dir/main.c.obj	4eeffae549869770
+16	102	7560039739327592	CMakeFiles/Codigo_Fonte.dir/algoritmo.c.obj	54823117958b1d3a
+23	104	7560039739357729	CMakeFiles/Codigo_Fonte.dir/utils.c.obj	23e70f1ba144bed7
+104	171	7560039739992228	Codigo_Fonte.exe	cabc39abe190c9b2

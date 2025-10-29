@@ -1,0 +1,3 @@
+C:/Users/Asus/Desktop/DiogoSilva_2023139070_PauloSoares_2023140277/Codigo Fonte/cmake-build-debug/CMakeFiles/Codigo_Fonte.dir
+C:/Users/Asus/Desktop/DiogoSilva_2023139070_PauloSoares_2023140277/Codigo Fonte/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Desktop/DiogoSilva_2023139070_PauloSoares_2023140277/Codigo Fonte/cmake-build-debug/CMakeFiles/rebuild_cache.dir
